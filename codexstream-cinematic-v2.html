@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CodeXstream | Web Development, Apps &amp; Digital Marketing Agency in Mohali</title>
+<meta name="description" content="CodeXstream designs, builds, tests and markets custom websites, web apps and mobile apps. Scroll through a project from first survey to launch and growth.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{--ink:#132020;--mut:#386161;--blue:#1295ed;--b2:#0e78be;--mint:#5ba492;--pad:clamp(20px,5vw,80px);--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box}html{background:#eef6fd}
+body{margin:0;font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;letter-spacing:-.035em;margin:0;line-height:1.05}
+a{color:inherit;text-decoration:none}p{margin:0}ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--b2);outline-offset:3px;border-radius:8px}
+#gl{position:fixed;inset:0;width:100%;height:100%;display:block}
+.fx{position:fixed;inset:0;pointer-events:none;z-index:3;background:radial-gradient(ellipse at 50% 45%,transparent 55%,rgba(19,32,32,.2))}
+.fx::after{content:"";position:absolute;inset:0;opacity:.08;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+#sf{position:fixed;inset:0;pointer-events:none;z-index:2;mix-blend-mode:screen;opacity:var(--so,0);background:radial-gradient(circle at var(--sx,50%) var(--sy,30%),rgba(255,236,200,.7),rgba(255,226,180,.22) 22%,transparent 46%),repeating-conic-gradient(from 0deg at var(--sx,50%) var(--sy,30%),rgba(255,240,210,.16) 0 1.5deg,transparent 1.5deg 6deg);-webkit-mask-image:radial-gradient(circle at var(--sx,50%) var(--sy,30%),#000,transparent 60%);mask-image:radial-gradient(circle at var(--sx,50%) var(--sy,30%),#000,transparent 60%)}
+#ld{position:fixed;inset:0;z-index:100;background:#eef6fd;display:grid;place-items:center;text-align:center;transition:opacity 1.2s var(--ease),visibility 1.2s}
+#ld.off{opacity:0;visibility:hidden}
+#ld b{font:700 clamp(44px,8vw,110px)/1 'Space Grotesk';letter-spacing:-.04em}#ld b i{font-style:normal;color:var(--blue)}
+#ld small{display:block;margin-top:14px;font:13px 'JetBrains Mono';color:var(--mut)}
+#ld span{display:block;height:2px;margin:18px auto 0;width:160px;background:linear-gradient(90deg,var(--blue),var(--mint));animation:ln 1.4s var(--ease) infinite}
+@keyframes ln{0%{transform:scaleX(0);transform-origin:left}50%{transform:scaleX(1);transform-origin:left}51%{transform-origin:right}100%{transform:scaleX(0);transform-origin:right}}
+.nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:calc(env(safe-area-inset-top,0px) + 22px) var(--pad) 0}
+.logo{font:700 24px 'Space Grotesk';letter-spacing:-.02em}.logo b{color:var(--blue)}
+.tk{display:flex;gap:6px;padding:6px;border-radius:99px;background:rgba(255,255,255,.62);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.85)}
+.tk button{border:0;background:none;font:500 13px 'DM Sans';color:var(--mut);padding:9px 14px;border-radius:99px;cursor:pointer;transition:.3s var(--ease)}
+.tk button.on{background:var(--ink);color:#fff}
+.cta{padding:13px 24px;border-radius:99px;background:var(--blue);color:#fff;font-weight:700;box-shadow:0 14px 34px -12px rgba(18,149,237,.8)}
+#sc{height:2100vh}
+.cp{position:fixed;z-index:10;left:var(--pad);bottom:max(9vh,60px);width:min(500px,calc(100vw - 2*var(--pad)));max-height:78vh;overflow:auto;opacity:0;pointer-events:none;will-change:transform,opacity;scrollbar-width:none}
+.cp::-webkit-scrollbar{display:none}
+.cp.r{left:auto;right:var(--pad)}.cp.w{width:min(660px,calc(100vw - 2*var(--pad)))}.cp.on{pointer-events:auto}
+.cp.k{padding:28px 30px;border-radius:26px;background:rgba(255,255,255,.7);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.88);box-shadow:0 40px 80px -50px rgba(14,60,95,.55)}
+.lb{font:500 13px 'JetBrains Mono';color:var(--b2);margin-bottom:14px}
+.cp h2{font-size:clamp(28px,3.4vw,46px);margin-bottom:14px}.cp p{color:var(--mut);font-size:17px;line-height:1.6}
+.hero{top:max(17vh,110px);bottom:auto;width:min(900px,calc(100vw - 2*var(--pad)))}
+.hero h1{font-size:clamp(40px,7.2vw,104px);letter-spacing:-.045em}.hero h1 em{font-style:normal;background:linear-gradient(100deg,#0e78be,#1295ed 50%,#5ba492);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:19px;margin-top:22px;max-width:46ch;color:#27494a}
+.cue{position:fixed;left:var(--pad);bottom:28px;z-index:10;font:12px 'JetBrains Mono';color:var(--mut);display:flex;gap:12px;align-items:center;transition:opacity .5s}
+.cue i{width:1px;height:42px;background:linear-gradient(var(--b2),transparent);animation:cu 2s infinite}@keyframes cu{50%{transform:scaleY(.3);transform-origin:top}}
+.sv{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}.sv span{padding:6px 13px;border-radius:99px;background:rgba(18,149,237,.1);color:#0b5a8e;font-size:14px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px 22px;margin-top:6px}.g2 li{padding:12px 0;border-top:1px solid rgba(19,32,32,.12);font-size:15px;color:var(--mut)}.g2 b{display:block;color:var(--ink);font:600 17px 'Space Grotesk'}
+.ls li{padding:12px 0 12px 28px;position:relative;border-top:1px solid rgba(19,32,32,.12);color:var(--mut);font-size:16px}.ls li::before{content:"";position:absolute;left:2px;top:19px;width:12px;height:6px;border-left:2px solid var(--mint);border-bottom:2px solid var(--mint);transform:rotate(-45deg)}.ls b{color:var(--ink)}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:99px;font-weight:700;background:var(--blue);color:#fff;border:0;cursor:pointer;font-size:16px;box-shadow:0 14px 34px -12px rgba(18,149,237,.8)}.btn.g{background:#fff;color:var(--ink);box-shadow:none;border:1px solid rgba(19,32,32,.15)}
+.qt{font:500 clamp(22px,2.6vw,32px)/1.3 'Space Grotesk';letter-spacing:-.02em;color:var(--ink)}.qa{margin-top:18px;color:var(--mut);font-size:15px}.qa b{color:var(--ink)}
+details{border-top:1px solid rgba(19,32,32,.12)}summary{cursor:pointer;list-style:none;padding:15px 0;font:600 18px 'Space Grotesk';display:flex;justify-content:space-between;gap:16px}summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--blue);font-size:24px;line-height:1}details[open] summary::after{content:"–"}details p{padding-bottom:14px;font-size:16px}
+form{display:grid;gap:10px;margin-top:6px}input,textarea{width:100%;padding:13px 15px;border-radius:14px;border:1px solid rgba(19,32,32,.18);background:rgba(255,255,255,.9);font:16px 'DM Sans';color:var(--ink)}input:focus,textarea:focus{outline:0;border-color:var(--blue);box-shadow:0 0 0 4px rgba(18,149,237,.2)}
+.ad{margin-top:16px;font-size:14px;color:var(--mut);line-height:1.7}
+.lm{position:fixed;left:0;top:0;z-index:9;padding:8px 14px;border-radius:99px;background:#fff;font:600 14px 'Space Grotesk';box-shadow:0 18px 36px -16px rgba(14,60,95,.6);pointer-events:none;opacity:0;white-space:nowrap}.lm::before{content:"";display:inline-block;width:8px;height:8px;margin-right:8px;border-radius:50%;background:var(--blue)}
+#bar{position:fixed;left:0;top:0;height:3px;width:100%;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,var(--blue),var(--mint));z-index:30}
+#cn{position:fixed;right:var(--pad);bottom:28px;z-index:10;font:500 13px 'JetBrains Mono';color:var(--mut)}
+#tip{position:fixed;z-index:25;pointer-events:none;padding:9px 16px;border-radius:99px;background:var(--ink);color:#fff;font-size:14px;font-weight:500;opacity:0;transform:translate(14px,14px);transition:opacity .25s}
+@media(max-width:900px){.tk{display:none}.cp,.cp.r{left:var(--pad);right:auto}.cta{padding:11px 18px}.g2{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div id="ld"><div><b>Code<i>X</i>stream</b><small>Building the world…</small><span></span></div></div>
+<div id="bar"></div>
+<canvas id="gl" aria-hidden="true"></canvas><div id="sf" aria-hidden="true"></div><div class="fx" aria-hidden="true"></div><div id="tip"></div>
+<header class="nav"><a class="logo" href="#" aria-label="CodeXstream">Code<b>X</b>stream</a><nav class="tk" id="tk" aria-label="Chapters"></nav><a class="cta" href="mailto:info@codexstream.com?subject=Project%20enquiry">Get a free quote</a></header>
+
+<!-- 00 -->
+<article class="cp hero"><h1>We design and engineer websites, apps and <em>growth.</em></h1><p>One team for strategy, design, engineering, testing and marketing. Scroll to watch a project go from first survey to launch day, and beyond.</p></article>
+<!-- 01 -->
+<article class="cp k"><div class="lb">About CodeXstream</div><h2>A development partner, not just a vendor.</h2><p>We start by understanding your business, not just your brief. You talk directly to the designers and developers building your product, from first call to launch and beyond.</p></article>
+<!-- 02 -->
+<article class="cp k r w"><div class="lb">What we do</div><h2>Digital products, crafted to perform.</h2><ul class="g2"><li><b>Web Development</b>Fast, secure, scalable websites, web apps and online stores.</li><li><b>Mobile App Development</b>iOS, Android and cross-platform apps people love to use.</li><li><b>React &amp; Full-stack</b>Dedicated engineers using modern, proven tools.</li><li><b>UI/UX &amp; Web Design</b>Beautiful, user-first interfaces you can try as a prototype.</li><li><b>Quality Assurance</b>Tested on every device and browser before launch.</li><li><b>Digital Marketing</b>SEO, ads and social that turn your site into a lead engine.</li></ul></article>
+<!-- 03 -->
+<article class="cp k"><div class="lb">Process 01 · Discovery</div><h2>We survey the ground first.</h2><p>We learn your business, your users and your goals, then turn them into a clear brief and measures of success.</p></article>
+<!-- 04 -->
+<article class="cp k r"><div class="lb">Process 02 · Strategy &amp; plan</div><h2>Every stake has a purpose.</h2><p>Scope, architecture, milestones and a fixed quote, so everyone knows exactly what’s being built and when.</p></article>
+<!-- 05 -->
+<article class="cp k"><div class="lb">Process 03 · Design</div><h2>Structure takes shape.</h2><p>Wireframes, clickable prototypes and a polished interface you can try before a single line of code is written.</p></article>
+<!-- 06 -->
+<article class="cp k r"><div class="lb">Process 04 · Build</div><h2>Glazed, floor by floor.</h2><p>Focused sprints with regular demos, so you see real progress every week instead of waiting for a big reveal.</p></article>
+<!-- 07 -->
+<article class="cp k"><div class="lb">Process 04 · Test</div><h2>Every floor gets inspected.</h2><p>QA across devices and browsers is built into every release. Tested on real phones, tablets and browsers before anything goes live.</p></article>
+<!-- 08 -->
+<article class="cp k r"><div class="lb">Process 05 · Launch</div><h2>Lights on.</h2><p>We deploy, monitor and promote with SEO, ads and social. Hover over the tower to explore what we build.</p></article>
+<!-- 09 -->
+<article class="cp k w"><div class="lb">Digital marketing</div><h2>Marketing that drives growth.</h2><ul class="ls"><li><b>SEO &amp; content</b> that gets you found</li><li><b>Google Ads &amp; PPC</b> campaigns with a clear return</li><li><b>Social media</b> campaigns that build an audience</li><li><b>Landing pages</b> that convert visitors into leads</li><li><b>Clear monthly reporting</b> so you always see the results</li></ul></article>
+<!-- 10 -->
+<article class="cp k r w"><div class="lb">Selected work</div><h2>Products we’ve designed, built and launched.</h2><ul class="ls"><li><b>Magento Store Recovery:</b> rescuing a stalled online store and taking it live</li><li><b>Sales Analytics Dashboard:</b> live sales and stock insights in one fast view</li><li><b>Service Booking App:</b> book, pay and track appointments on iOS and Android</li><li><b>Lead Generation Campaign:</b> turning a quiet website into a steady lead source</li></ul></article>
+<!-- 11 -->
+<article class="cp k"><div class="lb">Technology</div><h2>The right stack for your goals.</h2><p>We recommend the tools that fit your goals and budget, not the trendiest.</p><div class="sv"><span>React</span><span>Next.js</span><span>Node.js</span><span>Laravel</span><span>Magento</span><span>Shopify</span><span>WordPress</span><span>Flutter</span><span>React Native</span><span>Figma</span></div></article>
+<!-- 12 -->
+<article class="cp k r w"><div class="lb">Our team</div><h2>The people behind your project.</h2><ul class="g2"><li><b>Arjun Mehta</b>Founder &amp; Project Lead</li><li><b>Simran Kaur</b>UI/UX Designer</li><li><b>Karan Malhotra</b>Lead Full-stack Developer</li><li><b>Priya Nair</b>React Engineer</li><li><b>Aman Verma</b>Mobile App Developer</li><li><b>Neha Gill</b>QA &amp; Testing Lead</li></ul></article>
+<!-- 13 -->
+<article class="cp k w"><div class="lb">Why CodeXstream</div><h2>On time, on budget, then growth.</h2><ul class="ls"><li><b>Built around your business:</b> strategy before a single line of code</li><li><b>Quality built in:</b> testing at every stage, not just the end</li><li><b>Clear commitments:</b> fixed, itemised quotes and regular progress updates</li></ul></article>
+<!-- 14 -->
+<article class="cp k r"><div class="lb">Client story</div><p class="qt">“CodeXstream did an excellent job on our Magento project. The team understood the complexities of the platform, communicated clearly, and helped turn a difficult project around.”</p><p class="qa"><b>Guy Bacharos</b><br>Magento E-commerce Development</p></article>
+<!-- 15 -->
+<article class="cp k w"><div class="lb">FAQ</div><h2>Your questions, answered.</h2><details open><summary>How much does a website or app cost?</summary><p>Every project is different, so we quote after a free discovery call, with a fixed, itemised proposal before any work begins.</p></details><details><summary>How long does a typical project take?</summary><p>It depends on scope. You get a milestone schedule with clear delivery dates and regular progress updates.</p></details><details><summary>Can you take over an existing project?</summary><p>Absolutely. We regularly audit, stabilise and launch stalled projects.</p></details><details><summary>Do you work with clients outside India?</summary><p>Yes. We collaborate remotely with clear communication in English across time zones.</p></details></article>
+<!-- 16 -->
+<article class="cp k r"><div class="lb">Start your project</div><h2>Have a project in mind? Let’s build it.</h2><form id="fm"><input name="n" placeholder="Full name" required autocomplete="name" aria-label="Full name"><input name="e" type="email" placeholder="Work email" required autocomplete="email" aria-label="Work email"><textarea name="m" rows="3" placeholder="Tell us about your project" aria-label="Project details"></textarea><button class="btn" type="submit">Get my free quote</button></form><p class="ad"><a href="tel:+911724000151">+91 172 400 0151</a> · <a href="mailto:info@codexstream.com">info@codexstream.com</a><br>Office No. 50, D-185, Phase 8B, Industrial Area, Mohali, Punjab · © 2026 CodeXstream</p></article>
+<div class="cue" id="cue"><i></i>Scroll to begin</div><div id="cn">01 / 17</div>
+<main id="sc"></main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+const $=s=>document.querySelector(s),RM=matchMedia('(prefers-reduced-motion:reduce)').matches,mob=innerWidth<800,NS=17;
+let R;try{R=new THREE.WebGLRenderer({canvas:$('#gl'),antialias:true,powerPreference:'high-performance'})}catch(e){$('#ld').innerHTML='<p style="padding:30px;font-family:sans-serif">This experience needs WebGL, which your browser has turned off.</p>';return}
+setTimeout(init,80);
+function init(){
+R.setPixelRatio(Math.min(devicePixelRatio,mob?1.5:1.75));R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;R.outputEncoding=THREE.sRGBEncoding;
+const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(46,1,.5,2600);sc.fog=new THREE.Fog(0xf0dcc8,60,560);
+const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),sm=(v,a,b)=>{const t=cl((v-a)/(b-a));return t*t*(3-2*t)},mix=(a,b,t)=>a+(b-a)*t,ease=t=>1-Math.pow(1-t,3);
+const r1=(a,b)=>{const s=Math.sin(a*127.1+b*311.7)*43758.5453;return s-Math.floor(s)};
+const n2=(x,y)=>{const i=Math.floor(x),j=Math.floor(y),fx=x-i,fy=y-j,u=fx*fx*(3-2*fx),v=fy*fy*(3-2*fy);return r1(i,j)*(1-u)*(1-v)+r1(i+1,j)*u*(1-v)+r1(i,j+1)*(1-u)*v+r1(i+1,j+1)*u*v};
+const fbm=(x,y)=>{let a=.5,s=0,f=1;for(let k=0;k<5;k++){s+=a*n2(x*f,y*f);f*=2;a*=.5}return s};
+const H=(x,z)=>{const d=Math.hypot(x,z),t=sm(d,150,290),m=sm(d,22,70);let y=fbm(x*.02+9,z*.02)*4*m+t*(fbm(x*.009+3,z*.009)*95-18+(d-150)*.07);const Lm=Math.max(0,1-Math.hypot(x-30,z-222)/110);return y*(1-sm(Lm,.05,.5))-sm(Lm,.15,.7)*7};
+const T=(w,h,f,rep,lin)=>{const k=document.createElement('canvas');k.width=w;k.height=h;f(k.getContext('2d'),w,h);const t=new THREE.CanvasTexture(k);t.wrapS=t.wrapT=THREE.RepeatWrapping;if(rep)t.repeat.set(rep[0],rep[1]);if(!lin)t.encoding=THREE.sRGBEncoding;t.anisotropy=8;return t};
+const std=(c,r=.9,m=0)=>new THREE.MeshStandardMaterial({color:c,roughness:r,metalness:m});
+const O=new THREE.Object3D(),V=(x,y,z)=>new THREE.Vector3(x,y,z);
+
+/* sky + env */
+const sky=new THREE.Mesh(new THREE.SphereGeometry(1100,32,16),new THREE.ShaderMaterial({side:THREE.BackSide,depthWrite:false,fog:false,uniforms:{top:{value:new THREE.Color(0x86b9e4)},hor:{value:new THREE.Color(0xf6d3b4)},sun:{value:new THREE.Vector3(0,.3,1)}},
+vertexShader:'varying vec3 v;void main(){v=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+fragmentShader:'varying vec3 v;uniform vec3 top,hor,sun;void main(){float h=clamp(v.y,0.,1.);vec3 c=mix(hor,top,pow(h,.5));float s=max(dot(v,normalize(sun)),0.);c+=vec3(1.,.82,.58)*(pow(s,1200.)*4.+pow(s,14.)*.45);gl_FragColor=linearToOutputTexel(vec4(c,1.));}'}));
+sc.add(sky);const es=new THREE.Scene();es.add(new THREE.Mesh(sky.geometry,sky.material));sc.environment=new THREE.PMREMGenerator(R).fromScene(es).texture;
+const sun=new THREE.DirectionalLight(0xffffff,3);sun.castShadow=true;sun.shadow.mapSize.set(mob?1024:2048,mob?1024:2048);
+const sk=sun.shadow.camera;sk.left=sk.bottom=-80;sk.right=sk.top=80;sk.near=1;sk.far=500;sun.shadow.bias=-.0004;sun.shadow.normalBias=.35;
+const hemi=new THREE.HemisphereLight(0xcfe6ff,0x8a9a78,.85);sc.add(sun,sun.target,hemi);
+
+/* terrain */
+const N=mob?200:320,tg=new THREE.PlaneGeometry(780,780,N,N);tg.rotateX(-Math.PI/2);const P=tg.attributes.position;
+for(let i=0;i<P.count;i++)P.setY(i,H(P.getX(i),P.getZ(i)));tg.computeVertexNormals();
+const NR=tg.attributes.normal,col=new Float32Array(P.count*3),c=new THREE.Color(),g1=new THREE.Color(),g2=new THREE.Color(),g3=new THREE.Color(),g4=new THREE.Color(),g5=new THREE.Color();
+for(let i=0;i<P.count;i++){const x=P.getX(i),z=P.getZ(i),y=P.getY(i),n=n2(x*.15,z*.15),d=Math.hypot(x,z),sl=1-NR.getY(i);
+c.set(0xc9bd9c).lerp(g1.set(n>.55?0x6f9358:0x5d8449),sm(y,.1,1.6)).lerp(g2.set(0x8d8a7e),sm(y,26,40)).lerp(g5.set(0x857f73),sm(sl,.14,.34)).lerp(g3.set(0xeef2f5),sm(y,48,64)*(1-sm(sl,.2,.5))).lerp(g4.set(0xbab7ad),1-sm(d,14,26));c.offsetHSL(0,0,(n-.5)*.07);col.set([c.r,c.g,c.b],i*3)}
+tg.setAttribute('color',new THREE.BufferAttribute(col,3));
+const det=T(1024,1024,(x,w,h)=>{x.fillStyle='#d8d8d8';x.fillRect(0,0,w,h);for(let i=0;i<1600;i++){const px=Math.random()*w,py=Math.random()*h,r=3+Math.random()*34,v=150+Math.random()*105|0,g=x.createRadialGradient(px,py,0,px,py,r);g.addColorStop(0,`rgba(${v},${v},${v},.22)`);g.addColorStop(1,`rgba(${v},${v},${v},0)`);x.fillStyle=g;x.fillRect(px-r,py-r,r*2,r*2)}for(let i=0;i<26000;i++){const v=120+Math.random()*135|0;x.fillStyle=`rgba(${v},${v},${v},.5)`;x.fillRect(Math.random()*w,Math.random()*h,1+Math.random()*2,1+Math.random()*2)}},[95,95]);
+const ter=new THREE.Mesh(tg,new THREE.MeshStandardMaterial({vertexColors:true,map:det,bumpMap:det,bumpScale:.9,roughness:1}));ter.receiveShadow=true;sc.add(ter);
+
+/* water */
+const wn=T(256,256,(x,w,h)=>{const im=x.createImageData(w,h);for(let j=0;j<h;j++)for(let i=0;i<w;i++){const a=i/w*6.283,b=j/h*6.283,dx=Math.cos(a*3+Math.sin(b*2))*.5+Math.cos(a*7+b*4)*.25,dy=Math.cos(b*3+Math.sin(a*2))*.5+Math.cos(b*6-a*5)*.25,k=(j*w+i)*4;im.data[k]=128+dx*70;im.data[k+1]=128+dy*70;im.data[k+2]=255;im.data[k+3]=255}x.putImageData(im,0,0)},[80,80],true);
+const water=new THREE.Mesh(new THREE.PlaneGeometry(1000,1000).rotateX(-Math.PI/2),new THREE.MeshPhysicalMaterial({color:0x5a9bc2,roughness:.04,metalness:.1,transparent:true,opacity:.9,normalMap:wn,normalScale:new THREE.Vector2(.55,.55),envMapIntensity:1.6,clearcoat:1}));water.position.y=-1.2;sc.add(water);
+
+/* city layout (also reserves cells so trees/grass avoid buildings) */
+const occ=new Set(),LM=[[4,2],[-3,-4],[-5,3],[5,-3]];LM.forEach(([a,b])=>occ.add(a+','+b));
+const cls=[{h:12,ry:3,a:[]},{h:24,ry:6,a:[]},{h:44,ry:11,a:[]}];
+for(let gx=-9;gx<=9;gx++)for(let gz=-9;gz<=6;gz++){const x=gx*16,z=gz*16,d=Math.hypot(x,z);if(d<52||d>150||occ.has(gx+','+gz)||H(x,z)<.6||Math.random()<.2)continue;occ.add(gx+','+gz);const f=1.25-d/150+Math.random()*.35,k=f>1.0?2:f>.62?1:0;cls[k].a.push({x:x+(Math.random()-.5)*2,y:H(x,z),z:z+(Math.random()-.5)*2,w:8+Math.random()*4,dp:8+Math.random()*4,hh:cls[k].h*(.75+Math.random()*.55),dd:d})}
+const wm=T(64,64,(x,w,h)=>{x.fillStyle='#d9dfe2';x.fillRect(0,0,w,h);x.fillStyle='#7ea0b8';for(let i=0;i<4;i++)for(let j=0;j<4;j++)x.fillRect(i*16+3,j*16+4,10,8)}),
+we=T(64,64,(x,w,h)=>{x.fillStyle='#000';x.fillRect(0,0,w,h);for(let i=0;i<4;i++)for(let j=0;j<4;j++){if(Math.random()<.55){x.fillStyle=Math.random()<.5?'#ffd9a0':'#ffeccc';x.fillRect(i*16+3,j*16+4,10,8)}}});
+const cityMats=[],cityMeshes=[];
+cls.forEach(k=>{if(!k.a.length)return;const g=new THREE.BoxGeometry(1,1,1).translate(0,.5,0),uv=g.attributes.uv;for(let i=0;i<uv.count;i++)uv.setXY(i,uv.getX(i)*2,uv.getY(i)*k.ry);
+const m=new THREE.MeshStandardMaterial({map:wm,emissiveMap:we,emissive:0xffffff,emissiveIntensity:0,roughness:.35,metalness:.25,envMapIntensity:.9}),im=new THREE.InstancedMesh(g,m,k.a.length);im.castShadow=im.receiveShadow=true;
+k.a.forEach((b,i)=>im.setColorAt(i,new THREE.Color().setHSL(.55+Math.random()*.08,.08,.78+Math.random()*.14)));im.frustumCulled=false;k.im=im;cityMats.push(m);cityMeshes.push(k);sc.add(im)});
+const road=T(64,64,(x,w,h)=>{x.fillStyle='#8e9397';x.fillRect(0,0,w,h);x.fillStyle='#b3b6b2';x.fillRect(8,8,48,48);x.fillStyle='rgba(255,255,255,.5)';x.fillRect(31,0,2,8)},[19,16]);
+const ground=new THREE.Mesh(new THREE.PlaneGeometry(304,256).rotateX(-Math.PI/2),new THREE.MeshStandardMaterial({map:road,roughness:.9,transparent:true,opacity:0}));ground.position.set(0,.06,-24);ground.receiveShadow=true;sc.add(ground);
+let cityDirty=true;function cityUpdate(u){cityMeshes.forEach(k=>{k.a.forEach((b,i)=>{const a=ease(cl((u-9.0-b.dd/150*.9)/.5));O.position.set(b.x,b.y,b.z);O.scale.set(b.w,Math.max(.001,b.hh*a),b.dp);O.rotation.set(0,0,0);O.updateMatrix();k.im.setMatrixAt(i,O.matrix)});k.im.instanceMatrix.needsUpdate=true});ground.material.opacity=sm(u,8.9,9.8)}
+
+/* trees, rocks, grass */
+const blob=(r,s)=>{const g=new THREE.IcosahedronGeometry(r,2),p=g.attributes.position,v=new THREE.Vector3();for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i);const k=1+(n2(v.x*1.6+s,v.y*1.6+v.z*1.4)-.5)*.6;p.setXYZ(i,v.x*k,v.y*k*.85,v.z*k)}g.computeVertexNormals();return g};
+const leaf=T(128,128,(x,w,h)=>{x.fillStyle='#d6e0d0';x.fillRect(0,0,w,h);for(let i=0;i<900;i++){const v=150+Math.random()*105|0;x.fillStyle=`rgba(${v-30},${v},${v-50},.55)`;x.fillRect(Math.random()*w,Math.random()*h,3,2)}},[2,2]);
+const FO=[[0,5.6,0,2.7],[1.5,4.6,.9,1.9],[-1.3,4.9,-1.1,2.0],[.2,7.3,-.2,1.7]],NT=mob?320:560;
+const lm=new THREE.MeshStandardMaterial({map:leaf,roughness:.88}),fm=FO.map((f,i)=>new THREE.InstancedMesh(blob(f[3],i*5),lm,NT)),tt=new THREE.InstancedMesh(new THREE.CylinderGeometry(.22,.42,5.4,7).translate(0,2.7,0),std(0x5a4636,1),NT);
+let tc=0;const cc=new THREE.Color();
+for(let a=0;a<9000&&tc<NT;a++){const x=(Math.random()-.5)*600,z=(Math.random()-.5)*600,y=H(x,z),d=Math.hypot(x,z);if(d<46||y<.7||y>22||occ.has(Math.round(x/16)+','+Math.round(z/16))&&d<158)continue;
+const s=.7+Math.random()*.9,r=Math.random()*6.283,cs=Math.cos(r),sn=Math.sin(r);O.rotation.set(0,r,0);O.scale.setScalar(s);O.position.set(x,y-.2,z);O.updateMatrix();tt.setMatrixAt(tc,O.matrix);
+cc.setHSL(.22+Math.random()*.09,.4,.22+Math.random()*.12);fm.forEach((m,i)=>{const f=FO[i];O.position.set(x+(f[0]*cs+f[2]*sn)*s,y+f[1]*s,z+(-f[0]*sn+f[2]*cs)*s);O.updateMatrix();m.setMatrixAt(tc,O.matrix);m.setColorAt(tc,cc)});tc++}
+[tt,...fm].forEach(m=>{m.count=tc;m.castShadow=true;m.receiveShadow=true;sc.add(m)});
+const cn1=new THREE.InstancedMesh(new THREE.ConeGeometry(2.6,6,10).translate(0,5,0),std(0x2f4f3a,1),260),cn2=new THREE.InstancedMesh(new THREE.ConeGeometry(1.9,5,10).translate(0,8.5,0),std(0x38603f,1),260);let pc=0;
+for(let a=0;a<6000&&pc<260;a++){const x=(Math.random()-.5)*700,z=(Math.random()-.5)*700,y=H(x,z);if(y<14||y>42)continue;const s=.8+Math.random()*1.1;O.rotation.set(0,Math.random()*6,0);O.scale.setScalar(s);O.position.set(x,y-.5,z);O.updateMatrix();cn1.setMatrixAt(pc,O.matrix);cn2.setMatrixAt(pc,O.matrix);pc++}
+[cn1,cn2].forEach(m=>{m.count=pc;m.castShadow=true;sc.add(m)});
+const rg=new THREE.IcosahedronGeometry(1,2),rp=rg.attributes.position,vv=new THREE.Vector3();for(let i=0;i<rp.count;i++){vv.fromBufferAttribute(rp,i);const k=1+(n2(vv.x*2+4,vv.y*2+vv.z*2)-.5)*.7;rp.setXYZ(i,vv.x*k,vv.y*k*.7,vv.z*k)}rg.computeVertexNormals();
+const rk=new THREE.InstancedMesh(rg,new THREE.MeshStandardMaterial({map:det,color:0x8b877d,roughness:.95}),220);let rc2=0;
+for(let a=0;a<6000&&rc2<220;a++){const x=(Math.random()-.5)*560,z=(Math.random()-.5)*560,y=H(x,z),sl=Math.abs(H(x+3,z)-H(x-3,z));if(!(sl>2.4||(y<1&&y>-.6))||Math.hypot(x,z)<46)continue;const s=.5+Math.random()*2.6;O.rotation.set(Math.random(),Math.random()*6,Math.random()*.4);O.scale.set(s,s,s);O.position.set(x,y+s*.15,z);O.updateMatrix();rk.setMatrixAt(rc2++,O.matrix)}
+rk.count=rc2;rk.castShadow=rk.receiveShadow=true;sc.add(rk);
+const gtx=T(128,128,(x,w,h)=>{for(let i=0;i<14;i++){const bx=10+Math.random()*108,t=30+Math.random()*60,g=x.createLinearGradient(bx,h,bx+(Math.random()-.5)*30,h-t-30);g.addColorStop(0,'#3f6b2f');g.addColorStop(1,'#a8c46a');x.strokeStyle=g;x.lineWidth=2+Math.random()*2;x.beginPath();x.moveTo(bx,h);x.quadraticCurveTo(bx+(Math.random()-.5)*30,h-t*.6,bx+(Math.random()-.5)*50,h-t-30);x.stroke()}});
+const pl=new THREE.PlaneGeometry(1.4,1).translate(0,.5,0),pl2=pl.clone().rotateY(Math.PI/2),cat=(a,b)=>{const r=new Float32Array(a.length+b.length);r.set(a);r.set(b,a.length);return r},gg=new THREE.BufferGeometry();
+['position','uv','normal'].forEach(k=>gg.setAttribute(k,new THREE.BufferAttribute(cat(pl.attributes[k].array,pl2.attributes[k].array),k==='uv'?2:3)));gg.setIndex([0,2,1,2,3,1,4,6,5,6,7,5]);
+const gr=new THREE.InstancedMesh(gg,new THREE.MeshStandardMaterial({map:gtx,alphaTest:.45,side:THREE.DoubleSide,roughness:1}),mob?2500:6500);let gc=0;
+for(let a=0;a<20000&&gc<gr.count;a++){const x=(Math.random()-.5)*340,z=(Math.random()-.5)*340,y=H(x,z),d=Math.hypot(x,z);if(d<18||y<.4||y>8||occ.has(Math.round(x/16)+','+Math.round(z/16)))continue;const s=.8+Math.random()*1.4;O.rotation.set(0,Math.random()*6,0);O.scale.set(s,s,s);O.position.set(x,y-.05,z);O.updateMatrix();gr.setMatrixAt(gc,O.matrix);gr.setColorAt(gc++,cc.setHSL(.2+Math.random()*.08,.35,.45+Math.random()*.2))}
+gr.count=gc;gr.receiveShadow=true;sc.add(gr);
+
+/* site: plaza, survey grid, stakes */
+const pav=T(512,512,(x,w,h)=>{x.fillStyle='#dcd9d1';x.fillRect(0,0,w,h);for(let i=0;i<9000;i++){const v=200+Math.random()*40|0;x.fillStyle=`rgba(${v},${v-3},${v-8},.4)`;x.fillRect(Math.random()*w,Math.random()*h,2,2)}x.strokeStyle='#bdb9af';x.lineWidth=3;for(let i=0;i<=w;i+=64){x.beginPath();x.moveTo(i,0);x.lineTo(i,h);x.moveTo(0,i);x.lineTo(w,i);x.stroke()}},[5,5]);
+const plaza=new THREE.Mesh(new THREE.PlaneGeometry(64,64).rotateX(-Math.PI/2),new THREE.MeshStandardMaterial({map:pav,bumpMap:pav,bumpScale:.5,roughness:.85}));plaza.position.y=.05;plaza.receiveShadow=true;sc.add(plaza);
+const grid=new THREE.GridHelper(64,32,0x1295ed,0x1295ed);grid.material.transparent=true;grid.position.y=.14;sc.add(grid);
+const stakes=new THREE.Group();for(let i=0;i<12;i++){const a=i/12*6.283,s=new THREE.Group(),p=new THREE.Mesh(new THREE.CylinderGeometry(.09,.09,3.2,8),std(0xf4f6f8,.5));p.position.y=1.6;p.castShadow=true;const t=new THREE.Mesh(new THREE.ConeGeometry(.28,.7,8),new THREE.MeshStandardMaterial({color:0x1295ed,emissive:0x1295ed,emissiveIntensity:.9}));t.position.y=3.5;s.add(p,t);s.position.set(Math.cos(a)*26,.05,Math.sin(a)*26);stakes.add(s)}sc.add(stakes);
+
+/* tower */
+const gt=T(128,128,(x,w,h)=>{x.fillStyle='#cfe4f1';x.fillRect(0,0,w,h);const g=x.createLinearGradient(0,0,w,h);g.addColorStop(0,'rgba(255,255,255,.6)');g.addColorStop(.5,'rgba(255,255,255,0)');g.addColorStop(1,'rgba(110,165,205,.45)');x.fillStyle=g;x.fillRect(0,0,w,h);x.fillStyle='#34444e';x.fillRect(0,0,5,h);x.fillRect(0,0,w,4);x.fillStyle='rgba(52,68,78,.35)';x.fillRect(w/2-1,0,2,h)},[5,1]);
+const gte=T(128,128,(x,w,h)=>{x.fillStyle='#000';x.fillRect(0,0,w,h);for(let i=0;i<2;i++)if(Math.random()<.6){x.fillStyle='#ffd9a0';x.fillRect(i*64+8,10,48,h-20)}},[5,1]);
+const FL=12,FH=2.5,tower=new THREE.Group(),fl=[],gl=[],slabM=std(0xe8e5de,.75),colM=std(0xc4cdd4,.35,.55),slabT=new THREE.Group();
+const conc=T(128,128,(x,w,h)=>{x.fillStyle='#e6e3dc';x.fillRect(0,0,w,h);for(let i=0;i<2500;i++){const v=190+Math.random()*50|0;x.fillStyle=`rgb(${v},${v-2},${v-6})`;x.fillRect(Math.random()*w,Math.random()*h,2,2)}},[3,1]);slabM.map=conc;slabM.bumpMap=conc;slabM.bumpScale=.4;
+for(let i=0;i<FL;i++){const g=new THREE.Group();g.position.y=i*FH;const s=new THREE.Mesh(new THREE.BoxGeometry(12.8,.5,12.8),slabM);s.position.y=.25;
+const m=new THREE.MeshPhysicalMaterial({map:gt,color:0xdff0fa,metalness:.55,roughness:.05,transparent:true,opacity:0,envMapIntensity:2,clearcoat:1,clearcoatRoughness:.03,emissive:0xffffff,emissiveMap:gte,emissiveIntensity:0}),q=new THREE.Mesh(new THREE.BoxGeometry(11.4,FH-.5,11.4),m);q.position.y=.5+(FH-.5)/2;q.userData.i=i;
+g.add(s,q);[[1,1],[1,-1],[-1,1],[-1,-1]].forEach(([a,b])=>{const k=new THREE.Mesh(new THREE.BoxGeometry(.6,FH,.6),colM);k.position.set(a*5.9,FH/2,b*5.9);k.castShadow=true;g.add(k)});
+if(i===3||i===7){const pb=new THREE.Mesh(new THREE.BoxGeometry(12.8,.6,.8),std(0x4f7a44,1));[[0,6.2],[0,-6.2]].forEach(([a,b])=>{const k=pb.clone();k.position.set(a,.8,b);g.add(k)})}
+s.castShadow=s.receiveShadow=true;tower.add(g);fl.push(g);gl.push(q)}
+const lob=new THREE.Mesh(new THREE.BoxGeometry(15,.35,15),std(0x1295ed,.35,.4));lob.position.y=3.3;lob.castShadow=true;const roofP=new THREE.Mesh(new THREE.BoxGeometry(5,1.6,4),slabM);roofP.position.set(-2,FL*FH+.8,1);roofP.castShadow=true;
+const roofS=new THREE.Mesh(new THREE.BoxGeometry(12.8,.6,12.8),slabM);roofS.position.y=FL*FH+.3;roofS.castShadow=true;tower.add(lob,roofP,roofS);sc.add(tower);
+function wing(x,z,w,d,h){const g=new THREE.Group(),b=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),new THREE.MeshStandardMaterial({map:conc,roughness:.8})),m=new THREE.MeshPhysicalMaterial({map:gt,color:0xdff0fa,metalness:.5,roughness:.07,transparent:true,opacity:.72,envMapIntensity:1.8}),q=new THREE.Mesh(new THREE.BoxGeometry(w+.1,h-1.2,d+.1),m);b.position.y=h/2;q.position.y=h/2;b.castShadow=b.receiveShadow=true;q.castShadow=true;g.add(b,q);g.position.set(x,0,z);sc.add(g);return g}
+const wings=[wing(-23,8,24,11,5.5),wing(22,-9,20,12,7.5)];
+const sign=new THREE.Group(),em=new THREE.MeshStandardMaterial({color:0xffffff,emissive:0x1295ed,emissiveIntensity:0,roughness:.3});[Math.PI/4,-Math.PI/4].forEach(a=>{const b=new THREE.Mesh(new THREE.BoxGeometry(9,.7,.7),em);b.rotation.z=a;sign.add(b)});sign.position.y=FL*FH+4.8;sc.add(sign);
+const ant=new THREE.Mesh(new THREE.CylinderGeometry(.08,.14,5,8),std(0xdfe5ea,.3,.6));ant.position.y=FL*FH+3;ant.castShadow=true;sc.add(ant);
+const beam=new THREE.Mesh(new THREE.CylinderGeometry(3.2,6.5,320,32,1,true),new THREE.MeshBasicMaterial({color:0x9bd5ff,transparent:true,opacity:0,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide,fog:false}));beam.position.y=FL*FH+160;sc.add(beam);
+const bl=new THREE.PointLight(0x1295ed,0,80);bl.position.y=FL*FH+4;sc.add(bl);
+const scan=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(13.2,.1,13.2)),new THREE.LineBasicMaterial({color:0x2fbf9a,transparent:true,opacity:.95}));scan.visible=false;sc.add(scan);
+
+/* crane */
+const crane=new THREE.Group(),cm=std(0xf1f3f5,.5,.3),ca=new THREE.MeshStandardMaterial({color:0x1295ed,roughness:.4});
+const mast=new THREE.Mesh(new THREE.BoxGeometry(1.4,40,1.4),cm);mast.position.y=20;const jib=new THREE.Group();jib.position.y=40;
+const arm=new THREE.Mesh(new THREE.BoxGeometry(36,1.1,1.3),cm);arm.position.x=10;const cw=new THREE.Mesh(new THREE.BoxGeometry(5,2.4,2.4),ca);cw.position.x=-10;const cab=new THREE.Mesh(new THREE.BoxGeometry(2.2,2.2,2.2),ca);cab.position.set(1.5,-1.6,0);
+const rope=new THREE.Mesh(new THREE.CylinderGeometry(.04,.04,14,4),std(0x222a2e));rope.position.set(20,-7.5,0);const hook=new THREE.Mesh(new THREE.BoxGeometry(1.4,1,1.4),ca);hook.position.set(20,-14.5,0);
+jib.add(arm,cw,cab,rope,hook);crane.add(mast,jib);crane.position.set(-14,0,-15);crane.traverse(m=>{if(m.isMesh)m.castShadow=true});sc.add(crane);
+
+/* landmarks (the four projects) */
+const scr=(fn)=>T(256,256,fn),chart=scr((x,w,h)=>{x.fillStyle='#0b2a3f';x.fillRect(0,0,w,h);for(let i=0;i<9;i++){x.fillStyle=i%2?'#1295ed':'#5ba492';const bh=40+Math.random()*150;x.fillRect(14+i*26,h-18-bh,18,bh)}}),camp=scr((x,w,h)=>{const g=x.createLinearGradient(0,0,w,h);g.addColorStop(0,'#0e78be');g.addColorStop(1,'#5ba492');x.fillStyle=g;x.fillRect(0,0,w,h);x.fillStyle='rgba(255,255,255,.9)';x.fillRect(24,40,140,16);x.fillRect(24,70,100,10);x.fillStyle='#fff';x.fillRect(24,170,70,30)});
+const lmk=[];const mk=(ci,fn)=>{const g=new THREE.Group();fn(g);g.position.set(LM[ci][0]*16,H(LM[ci][0]*16,LM[ci][1]*16),LM[ci][1]*16);g.traverse(m=>{if(m.isMesh){m.castShadow=m.receiveShadow=true}});const r=new THREE.Mesh(new THREE.TorusGeometry(1.6,.2,12,32),new THREE.MeshStandardMaterial({color:0xffffff,emissive:0x1295ed,emissiveIntensity:1.4}));r.rotation.x=Math.PI/2;r.position.y=ci===1?36:18;g.add(r);g.userData.r=r;sc.add(g);lmk.push(g)};
+mk(0,g=>{const b=new THREE.Mesh(new THREE.BoxGeometry(24,7,15),new THREE.MeshStandardMaterial({map:conc,roughness:.8})),q=new THREE.Mesh(new THREE.BoxGeometry(22,5,.4),new THREE.MeshPhysicalMaterial({color:0xcfe8f5,metalness:.5,roughness:.05,envMapIntensity:2,transparent:true,opacity:.8})),cn=new THREE.Mesh(new THREE.BoxGeometry(24,.5,6),ca);b.position.y=3.5;q.position.set(0,3.4,7.7);cn.position.set(0,6.2,10);g.add(b,q,cn)});
+mk(1,g=>{const b=new THREE.Mesh(new THREE.BoxGeometry(9,30,9),new THREE.MeshStandardMaterial({color:0x26373f,metalness:.7,roughness:.25,emissiveMap:chart,emissive:0xffffff,emissiveIntensity:.8,envMapIntensity:1.5}));b.position.y=15;g.add(b)});
+mk(2,g=>{const b=new THREE.Mesh(new THREE.CylinderGeometry(8,8.5,4,40),new THREE.MeshStandardMaterial({map:conc,roughness:.7})),d=new THREE.Mesh(new THREE.SphereGeometry(7.6,32,16,0,6.283,0,1.57),new THREE.MeshPhysicalMaterial({color:0xdff0fa,metalness:.4,roughness:.04,transparent:true,opacity:.72,envMapIntensity:2}));b.position.y=2;d.position.y=4;g.add(b,d)});
+mk(3,g=>{const p1=new THREE.Mesh(new THREE.BoxGeometry(.9,9,.9),cm),p2=p1.clone(),pn=new THREE.Mesh(new THREE.BoxGeometry(24,11,.8),new THREE.MeshStandardMaterial({color:0xffffff,emissiveMap:camp,emissive:0xffffff,emissiveIntensity:.9}));p1.position.set(-6,4.5,0);p2.position.set(6,4.5,0);pn.position.y=14;g.add(p1,p2,pn)});
+const roofPt=V(0,FL*FH+4.8,0),arcs=lmk.map(g=>{const e=V(g.position.x,g.position.y+(g===lmk[1]?36:18),g.position.z),cv=new THREE.QuadraticBezierCurve3(roofPt,V((roofPt.x+e.x)/2,Math.max(roofPt.y,e.y)+34,(roofPt.z+e.z)/2),e),m=new THREE.Mesh(new THREE.TubeGeometry(cv,60,.16,6,false),new THREE.MeshBasicMaterial({color:0x2aa7ff,transparent:true,opacity:.9}));m.frustumCulled=false;sc.add(m);const pu=new THREE.Mesh(new THREE.SphereGeometry(.7,12,12),new THREE.MeshBasicMaterial({color:0xffffff}));sc.add(pu);return{cv,m,pu,n:m.geometry.index.count}});
+const lbl=['Magento Store Recovery','Sales Analytics Dashboard','Service Booking App','Lead Generation Campaign'].map(t=>{const d=document.createElement('div');d.className='lm';d.textContent=t;document.body.appendChild(d);return d});
+
+/* clouds */
+const ct=T(128,128,(x,w,h)=>{for(let i=0;i<14;i++){const px=30+Math.random()*68,py=44+Math.random()*40,r=18+Math.random()*26,g=x.createRadialGradient(px,py,0,px,py,r);g.addColorStop(0,'rgba(255,255,255,.55)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,w,h)}});
+const clouds=new THREE.Group();for(let i=0;i<(mob?60:120);i++){const hi=i%4===0,a=Math.random()*6.283,r=hi?60+Math.random()*340:100+Math.random()*340,s=new THREE.Sprite(new THREE.SpriteMaterial({map:ct,transparent:true,opacity:hi?.55:.8,depthWrite:false})),k=hi?70+Math.random()*60:90+Math.random()*80;s.scale.set(k*1.6,k*.7,1);s.position.set(Math.cos(a)*r,hi?80+Math.random()*50:55+Math.random()*25,Math.sin(a)*r);clouds.add(s)}sc.add(clouds);
+
+/* camera keyframes: [u, position, lookAt] */
+const KF=[[0,[60,12,262],[0,12,0]],[1,[28,9,195],[0,14,0]],[2,[-36,8,100],[0,12,0]],[3,[-40,9,34],[0,6,0]],[4,[-6,15,46],[0,4,0]],[5,[22,13,36],[0,14,0]],[6,[36,20,8],[0,20,0]],[7,[15,18,-30],[0,18,0]],[8,[-26,32,-14],[0,26,0]],[9,[-14,84,76],[0,22,0]],[10,[112,22,60],[64,5,32]],[10.33,[-30,20,62],[-80,4,48]],[10.66,[-100,24,-30],[-48,12,-64]],[11,[30,24,-100],[80,8,-48]],[11.5,[62,18,-8],[0,12,0]],[12,[-30,7,34],[0,18,0]],[13,[26,8,26],[0,24,0]],[14,[58,42,-34],[0,20,0]],[15,[-30,60,110],[0,12,0]],[16,[-50,12,170],[0,16,0]],[17,[44,10,232],[0,16,0]]];
+const cP=new THREE.CatmullRomCurve3(KF.map(k=>V(...k[1])),false,'catmullrom',.5),cL=new THREE.CatmullRomCurve3(KF.map(k=>V(...k[2])),false,'catmullrom',.5);
+const kp=u=>{let i=0;while(i<KF.length-2&&u>KF[i+1][0])i++;return (i+cl((u-KF[i][0])/(KF[i+1][0]-KF[i][0])))/(KF.length-1)};
+
+/* ui + state */
+const names=['Web development','Mobile apps','React & full-stack','UI/UX design','Quality assurance','Digital marketing'];
+const panels=[...document.querySelectorAll('.cp')],tk=$('#tk'),tabs=[['Services',2],['Process',3],['Work',10],['Team',12],['Contact',16]];
+tabs.forEach(([l,i])=>{const b=document.createElement('button');b.textContent=l;b.onclick=()=>scrollTo({top:(i+.5)/NS*(document.documentElement.scrollHeight-innerHeight),behavior:'smooth'});tk.appendChild(b)});
+const tb=[...tk.children];let p=0,sp=0,mx=0,my=0,hov=-1,lastU=-1;
+addEventListener('scroll',()=>{p=cl(scrollY/(document.documentElement.scrollHeight-innerHeight))},{passive:true});
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;const t=$('#tip');t.style.left=e.clientX+'px';t.style.top=e.clientY+'px'});
+$('#fm').addEventListener('submit',e=>{e.preventDefault();const f=e.target;location.href='mailto:info@codexstream.com?subject='+encodeURIComponent('Project enquiry from '+f.n.value)+'&body='+encodeURIComponent(f.m.value+'\n\n'+f.n.value+' ('+f.e.value+')')});
+const size=()=>{R.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix()};size();addEventListener('resize',size);
+const rcs=new THREE.Raycaster(),mv=new THREE.Vector2(),dir=new THREE.Vector3(),w1=new THREE.Color(),h2=new THREE.Color(),tmp=new THREE.Vector3(),lk=new THREE.Vector3(),cd=new THREE.Vector3(),sp3=new THREE.Vector3(),U=sky.material.uniforms,pr=new THREE.Vector3();
+const lbVis=[];
+
+function frame(t){requestAnimationFrame(frame);
+sp+=(p-sp)*(RM?1:.05);const u=sp*NS,day=Math.sin(Math.PI*cl(sp));
+const el=mix(.17,1.02,Math.pow(day,.8)),az=mix(1.0,-1.0,sp);dir.set(Math.cos(el)*Math.sin(az),Math.sin(el),Math.cos(el)*Math.cos(az));
+sun.position.copy(dir).multiplyScalar(180);sun.color.set(0xff9f63).lerp(w1.set(0xfff4e2),sm(day,.1,.7));sun.intensity=mix(2.1,3.3,day);U.sun.value.copy(dir);hemi.intensity=mix(.6,.95,day);
+U.top.value.set(0x79aee0).lerp(w1.set(0x4a95dc),day);U.hor.value.set(0xf3c7a4).lerp(h2.set(0xd9e9f6),sm(day,.1,.8));sc.fog.color.copy(U.hor.value);
+const hi=sm(u,8.5,9.8)*(1-sm(u,10,10.4))+sm(u,14.5,15.5)*(1-sm(u,15.8,16.2));sc.fog.near=mix(60,220,hi);sc.fog.far=mix(560,1300,hi);
+/* camera */
+const k=kp(u);cP.getPoint(k,tmp);cL.getPoint(k,lk);tmp.x+=mx*3;tmp.y-=my*2;cam.position.copy(tmp);cam.lookAt(lk);cam.fov=46+4*Math.sin(u*1.7)+(innerWidth<innerHeight?14:0);cam.updateProjectionMatrix();
+/* construction timeline (u = section units) */
+grid.material.opacity=.55*(1-sm(u,4.6,5.4));grid.visible=grid.material.opacity>.01;
+stakes.children.forEach((s,i)=>{const a=ease(cl((u-3-i*.04)/.5))*(1-sm(u,5.8,6.2));s.scale.setScalar(Math.max(.001,a));s.visible=a>.01});
+crane.scale.y=Math.max(.001,ease(cl((u-4.8)/.6))*(1-sm(u,8.2,8.8)));crane.visible=crane.scale.y>.01;jib.rotation.y=u*.9+t*.00012;
+fl.forEach((g,i)=>{const a=ease(cl((u-5-i*.07)/.4));g.scale.y=Math.max(.001,a);g.visible=a>.002;const b=ease(cl((u-6.2-i*.06)/.4));gl[i].material.opacity=.76*b;gl[i].visible=b>.01});
+wings.forEach((g,i)=>{const a=ease(cl((u-5.6-i*.3)/.6));g.scale.y=Math.max(.001,a);g.visible=a>.002});
+const sy=(u-7.05)/.9*FL*FH;scan.visible=u>7.05&&u<8.0;scan.position.y=cl(sy,0,FL*FH);
+const lt=sm(u,8.1,8.6),lit=(1-day)*1.25+lt*.35;
+gl.forEach((q,i)=>{const sc2=scan.visible?Math.max(0,1-Math.abs(sy-i*FH)/3.2):0;q.material.emissiveIntensity=(hov>=0&&(i/2|0)===(hov/2|0))?1.4:lit*ease(cl((u-6.4)/.5))+sc2*1.6;q.material.emissive.set(sc2>.05?0x62e0b5:(hov>=0&&(i/2|0)===(hov/2|0))?0x7cc8ff:0xffffff)});
+cityMats.forEach(m=>m.emissiveIntensity=lit*.9);
+em.emissiveIntensity=lt*(1.7+.4*Math.sin(t*.003));beam.material.opacity=.2*lt*(1-sm(u,10.5,11.5));bl.intensity=lt*1.2;sign.rotation.y=t*.0004;
+if(u>8.8&&u<11.5||cityDirty){cityUpdate(u);cityDirty=u<8.8&&lastU<0}else if(Math.floor(u)!==Math.floor(lastU)&&u>=11.5)cityUpdate(u);
+lmk.forEach((g,i)=>{const a=ease(cl((u-9.5-i*.12)/.5));g.scale.setScalar(Math.max(.001,a));g.visible=a>.01;g.userData.r.rotation.z=t*.0015});
+arcs.forEach((a,i)=>{const pg=cl((u-9.8-i*.1)/.5);a.m.geometry.setDrawRange(0,Math.floor(a.n*pg/36)*36);a.m.visible=pg>.01;const q=(t*.0003+i*.25)%1;a.cv.getPoint(q,a.pu.position);a.pu.visible=pg>.99});
+lastU=u;
+water.material.normalMap.offset.set(t*.00002,t*.000012);clouds.rotation.y=t*.000004;
+/* hover */
+let h=-1;if(u>8.3&&u<15.6&&matchMedia('(hover:hover)').matches){mv.set(mx*2,-my*2);rcs.setFromCamera(mv,cam);const hit=rcs.intersectObjects(gl,false)[0];if(hit&&hit.object.material.opacity>.4)h=hit.object.userData.i}
+if(h!==hov){hov=h;const tp=$('#tip');tp.style.opacity=h>=0?1:0;if(h>=0)tp.textContent=names[h/2|0];document.body.style.cursor=h>=0?'pointer':''}
+/* project labels */
+lbl.forEach((d,i)=>{const g=lmk[i];pr.copy(g.position);pr.y+=(i===1?42:24);pr.project(cam);const on=u>10&&u<11.4&&pr.z<1&&Math.abs(pr.x)<1.1&&Math.abs(pr.y)<1.1;d.style.opacity=on?1:0;d.style.transform=`translate(${(pr.x*.5+.5)*innerWidth-60}px,${(-pr.y*.5+.5)*innerHeight}px)`});
+/* sun glow */
+cam.getWorldDirection(cd);sp3.copy(cam.position).addScaledVector(dir,900).project(cam);const vis=cl(cd.dot(dir)*2.2-.2)*(sp3.z<1?1:0)*(1-day*.35);document.body.style.setProperty('--sx',(sp3.x*.5+.5)*100+'%');document.body.style.setProperty('--sy',(-sp3.y*.5+.5)*100+'%');$('#sf').style.setProperty('--so',vis*.85);
+/* panels */
+panels.forEach((el,i)=>{const a=i/NS+.004,b=(i+1)/NS-.004,o=cl(Math.min((sp-a)/.011,(b-sp)/.011));el.style.opacity=o;el.style.transform=`translateY(${(1-o)*28}px)`;el.classList.toggle('on',o>.5)});
+const ci=Math.min(NS-1,Math.floor(u));let tix=-1;tabs.forEach(([,i],j)=>{if(ci>=i)tix=j});tb.forEach((b,j)=>b.classList.toggle('on',j===tix));$('#cn').textContent=String(ci+1).padStart(2,'0')+' / '+NS;
+$('#bar').style.transform=`scaleX(${p})`;$('#cue').style.opacity=1-cl(sp*30);
+R.render(sc,cam)}
+frame(0);setTimeout(()=>$('#ld').classList.add('off'),RM?0:900)}
+})();
+</script>
+</body>
+</html>
